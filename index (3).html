@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>विद्यार्थी हितसुरक्षा मोहिम २०२६ | JKMVS Nashik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600;700;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #FF6B00;
+    --saffron-light: #FF8C38;
+    --saffron-pale: #FFF3E8;
+    --green: #1A6B2A;
+    --green-light: #22853A;
+    --green-pale: #E8F5EB;
+    --navy: #0D1B2A;
+    --navy-mid: #1C3252;
+    --gold: #D4A017;
+    --gold-light: #F0C040;
+    --white: #FAFAF8;
+    --gray-100: #F5F5F0;
+    --gray-200: #E8E8E0;
+    --gray-500: #888880;
+    --gray-700: #444440;
+    --red-alert: #C0392B;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    background: var(--white);
+    color: var(--navy);
+    overflow-x: hidden;
+    line-height: 1.7;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 55%, #1a4a30 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 0 0 60px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+  }
+
+  /* Tricolor bar */
+  .tricolor-bar {
+    display: flex;
+    height: 6px;
+    width: 100%;
+  }
+  .tricolor-bar span:nth-child(1) { flex: 1; background: var(--saffron); }
+  .tricolor-bar span:nth-child(2) { flex: 1; background: white; }
+  .tricolor-bar span:nth-child(3) { flex: 1; background: var(--green); }
+
+  .header-logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 28px 20px 0;
+    position: relative;
+    z-index: 2;
+  }
+
+  .header-logo-row img {
+    height: 72px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  }
+
+  .org-title-block {
+    text-align: center;
+  }
+
+  .org-name {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+  }
+
+  .hero-headline {
+    font-size: clamp(28px, 6vw, 52px);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.25;
+    margin-top: 10px;
+  }
+
+  .hero-headline span.accent {
+    color: var(--saffron-light);
+  }
+
+  .hero-content {
+    text-align: center;
+    padding: 36px 20px 0;
+    position: relative;
+    z-index: 2;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: rgba(255,107,0,0.2);
+    border: 1px solid var(--saffron);
+    color: var(--saffron-light);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 5px 18px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .hero-sub {
+    font-size: clamp(15px, 2.5vw, 18px);
+    color: rgba(255,255,255,0.75);
+    margin-top: 16px;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta {
+    margin-top: 32px;
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--saffron);
+    color: #fff;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 4px 18px rgba(255,107,0,0.4);
+  }
+
+  .btn-primary:hover { background: var(--saffron-light); transform: translateY(-2px); }
+
+  .btn-secondary {
+    background: transparent;
+    color: #fff;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 13px 30px;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: border-color 0.2s, transform 0.15s;
+  }
+
+  .btn-secondary:hover { border-color: #fff; transform: translateY(-2px); }
+
+  /* ─── NEWS ANALYSIS SECTION ─── */
+  .section { padding: 64px 20px; }
+  .section-inner { max-width: 960px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 900;
+    color: var(--navy);
+    line-height: 1.3;
+    margin-bottom: 36px;
+  }
+
+  .section-title em {
+    color: var(--green);
+    font-style: normal;
+  }
+
+  /* News cards */
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .news-card {
+    background: #fff;
+    border: 1px solid var(--gray-200);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .news-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,0.1); }
+
+  .news-card-header {
+    background: var(--navy);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .news-badge {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+
+  .badge-divya { background: #e63946; color: #fff; }
+  .badge-lokmat { background: #c0392b; color: #fff; }
+
+  .news-date { font-size: 11px; color: rgba(255,255,255,0.55); margin-left: auto; font-family: 'DM Mono', monospace; }
+
+  .news-card-body { padding: 20px 18px; }
+
+  .news-card-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .news-points { list-style: none; }
+  .news-points li {
+    font-size: 14px;
+    color: var(--gray-700);
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--gray-200);
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    line-height: 1.5;
+  }
+  .news-points li:last-child { border-bottom: none; }
+  .news-points li::before { content: '→'; color: var(--saffron); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+  /* Key changes highlight */
+  .changes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .change-card {
+    background: var(--saffron-pale);
+    border-left: 4px solid var(--saffron);
+    border-radius: 8px;
+    padding: 18px 16px;
+  }
+
+  .change-card.green-card {
+    background: var(--green-pale);
+    border-left-color: var(--green);
+  }
+
+  .change-card.navy-card {
+    background: #EEF2F8;
+    border-left-color: var(--navy-mid);
+  }
+
+  .change-icon { font-size: 24px; margin-bottom: 8px; }
+  .change-title { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+  .change-desc { font-size: 13px; color: var(--gray-700); line-height: 1.5; }
+
+  /* ─── RESPONSE FORM ─── */
+  .form-section { background: var(--gray-100); }
+
+  .form-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    border: 1px solid var(--gray-200);
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+
+  .form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy-mid);
+    letter-spacing: 0.5px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 14px;
+    padding: 10px 14px;
+    border: 1.5px solid var(--gray-200);
+    border-radius: 8px;
+    color: var(--navy);
+    background: var(--gray-100);
+    transition: border-color 0.2s, background 0.2s;
+    outline: none;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--saffron);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 110px; }
+
+  .reaction-type-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+
+  .reaction-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 18px;
+    border: 2px solid var(--gray-200);
+    border-radius: 30px;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #fff;
+    color: var(--gray-700);
+  }
+
+  .reaction-btn.active.support { border-color: var(--green); background: var(--green-pale); color: var(--green); }
+  .reaction-btn.active.oppose { border-color: var(--red-alert); background: #FDECEA; color: var(--red-alert); }
+  .reaction-btn.active.suggest { border-color: var(--saffron); background: var(--saffron-pale); color: var(--saffron); }
+  .reaction-btn.active.question { border-color: var(--navy-mid); background: #EEF2F8; color: var(--navy-mid); }
+
+  .reaction-btn:hover { border-color: var(--saffron); }
+
+  .submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--saffron) 0%, #FF8C00 100%);
+    color: #fff;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.15s;
+    box-shadow: 0 4px 18px rgba(255,107,0,0.35);
+    margin-top: 8px;
+  }
+
+  .submit-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .submit-btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+  .form-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--gray-500);
+    margin-top: 14px;
+  }
+
+  .success-msg {
+    display: none;
+    background: var(--green-pale);
+    border: 1.5px solid var(--green);
+    color: var(--green);
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 16px;
+  }
+
+  /* ─── LIVE CHART ─── */
+  .chart-section { background: var(--navy); color: #fff; }
+
+  .chart-section .section-title { color: #fff; }
+  .chart-section .section-label { color: var(--gold-light); }
+
+  .chart-wrapper {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 32px;
+  }
+
+  .chart-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .chart-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .chart-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.85);
+    min-width: 110px;
+  }
+
+  .bar-track {
+    flex: 1;
+    background: rgba(255,255,255,0.08);
+    border-radius: 30px;
+    height: 32px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    transition: width 1.2s cubic-bezier(0.23, 1, 0.32, 1);
+    width: 0%;
+  }
+
+  .bar-support { background: linear-gradient(90deg, #22853A, #2ecc71); }
+  .bar-oppose { background: linear-gradient(90deg, #c0392b, #e74c3c); }
+  .bar-suggest { background: linear-gradient(90deg, #FF6B00, #FF8C38); }
+  .bar-question { background: linear-gradient(90deg, #1C3252, #2980b9); }
+
+  .bar-count {
+    font-size: 14px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.7);
+    min-width: 36px;
+    text-align: right;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .chart-total {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 15px;
+    color: rgba(255,255,255,0.55);
+  }
+
+  .chart-total strong {
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 4px;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .loading-state {
+    text-align: center;
+    padding: 40px;
+    color: rgba(255,255,255,0.45);
+    font-size: 15px;
+  }
+
+  /* ─── FAQ / MUDDHE ─── */
+  .muddhe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .muddha-card {
+    border: 1.5px solid var(--gray-200);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .muddha-header {
+    background: var(--navy);
+    color: #fff;
+    padding: 14px 18px;
+    font-size: 15px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .muddha-body {
+    padding: 16px 18px;
+    background: #fff;
+  }
+
+  .muddha-body p {
+    font-size: 13.5px;
+    color: var(--gray-700);
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+  .muddha-body p:last-child { margin-bottom: 0; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.6);
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  footer .footer-inner { max-width: 700px; margin: 0 auto; }
+  footer .slogan {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--gold-light);
+    margin-bottom: 12px;
+    font-family: 'Tiro Devanagari Marathi', serif;
+  }
+  footer .contact-row {
+    font-size: 13px;
+    margin-top: 10px;
+    color: rgba(255,255,255,0.5);
+  }
+  footer .contact-row a { color: var(--saffron-light); text-decoration: none; }
+  footer .hashtag {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--saffron);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 600px) {
+    .form-card { padding: 24px 16px; }
+    .chart-wrapper { padding: 20px 14px; }
+    .chart-label { min-width: 85px; font-size: 12px; }
+    .header-logo-row img { height: 50px; }
+  }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-content > * { animation: fadeUp 0.7s ease both; }
+  .hero-content > *:nth-child(1) { animation-delay: 0.05s; }
+  .hero-content > *:nth-child(2) { animation-delay: 0.15s; }
+  .hero-content > *:nth-child(3) { animation-delay: 0.25s; }
+  .hero-content > *:nth-child(4) { animation-delay: 0.35s; }
+
+  /* Alert banner */
+  .alert-banner {
+    background: linear-gradient(90deg, var(--saffron), #FF8C00);
+    color: #fff;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<!-- Alert -->
+<div class="alert-banner">
+  📰 ताज्या बातम्यांनुसार: दहावी-बारावी परीक्षा पद्धतीत महत्त्वाचे बदल प्रस्तावित — मार्च २०२७ पासून लागू — तुमचे मत नोंदवा!
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="tricolor-bar"><span></span><span></span><span></span></div>
+
+  <div class="header-logo-row">
+    <img src="https://i.ibb.co/HfNbvvfh/IMG-20251026-WA0020.jpg" alt="JKMVS Logo">
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-tag">जीवन केशरी मराठी विद्यार्थी समूह, नाशिक</div>
+    <h1 class="hero-headline">
+      विद्यार्थी <span class="accent">हितसुरक्षा</span><br>मोहिम २०२६
+    </h1>
+    <p class="hero-sub">
+      दहावी व बारावी बोर्ड परीक्षा पद्धतीतील प्रस्तावित बदलांबाबत<br>
+      जनमत व प्रतिक्रिया नोंदणी मोहिम
+    </p>
+    <div class="hero-cta">
+      <a href="#form-section" class="btn-primary">🗳️ प्रतिक्रिया नोंदवा</a>
+      <a href="#news-section" class="btn-secondary">📰 बातम्या पहा</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS ANALYSIS -->
+<section class="section" id="news-section">
+  <div class="section-inner">
+    <div class="section-label">बातम्यांचे विश्लेषण</div>
+    <div class="section-title">काय <em>बदलणार आहे?</em></div>
+
+    <div class="news-grid">
+      <!-- Divya Marathi -->
+      <div class="news-card">
+        <div class="news-card-header">
+          <span class="news-badge badge-divya">दिव्य मराठी</span>
+          <span class="news-date">५ जून २०२५</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-title">दहावी, बारावी बोर्ड परीक्षेचा पॅटर्न बदलणार; आता १५ एप्रिलपर्यंत निकाल</div>
+          <ul class="news-points">
+            <li>प्रश्नपत्रिकाही ऑनलाईन — केंद्रावर प्रिंट केल्या जाणार</li>
+            <li>उत्तरपत्रिका तपासणी आता 'ऑन-स्क्रीन' — डिजिटल मूल्यांकन</li>
+            <li>परीक्षेचा कालावधी कमी करून १५ एप्रिलपर्यंत निकाल घोषित होणार</li>
+            <li>२,५०० असुविधाग्रस्त परीक्षा केंद्रे बंद होणार</li>
+            <li>ऑनलाइन निकाल घोषणेनंतर ८-१० दिवसांत गुणपत्रिका</li>
+            <li>गुणपत्रिकेवर विद्यार्थ्याचा रंगीत फोटो असणार</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Lokmat -->
+      <div class="news-card">
+        <div class="news-card-header">
+          <span class="news-badge badge-lokmat">लोकमत</span>
+          <span class="news-date">५ जून २०२५</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-title">१० वी, १२ वीच्या परीक्षा पद्धतीत बदल — डॉ. कुळकर्णी यांची माहिती</div>
+          <ul class="news-points">
+            <li>निकालाची तारीख: परीक्षेचा निकाल १५ एप्रिलपर्यंत; गुणपत्रिका वितरण ८-१० दिवसांत</li>
+            <li>ऑन-स्क्रीन मूल्यमापन: उत्तरपत्रिकांची तालुका पातळीवर 'ऑनस्क्रीन' तपासणी; परीक्षकांना मानधन</li>
+            <li>परीक्षा केंद्रांची संख्या ८,५०० वरून ६,००० पर्यंत कमी होणार</li>
+            <li>फी माफी: CSR (CSR) फंडातून अतिवृष्टी/नैसर्गिक आपत्तीग्रस्त विद्यार्थ्यांचे शुल्क माफ</li>
+            <li>शाळांना कायम मान्यता: तालुका माहिती १५ जूनपर्यंत सादर; मग कायम मान्यता</li>
+            <li>'शिक्षण संक्रमण' अॅप: इयत्ता ५ वी, ८ वी, १० वी, १२ वी साठी विनामूल्य</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Key Changes Grid -->
+    <div class="section-label" style="margin-top:40px;">मुख्य बदल — एका नजरेत</div>
+    <div class="changes-grid">
+      <div class="change-card">
+        <div class="change-icon">📱</div>
+        <div class="change-title">ऑनलाईन प्रश्नपत्रिका</div>
+        <div class="change-desc">प्रश्नपत्रिका ऑनलाईन पाठवली जाईल; केंद्रावर प्रिंट करण्यात येईल. मार्च २०२७ पासून लागू.</div>
+      </div>
+      <div class="change-card green-card">
+        <div class="change-icon">🖥️</div>
+        <div class="change-title">ऑन-स्क्रीन तपासणी</div>
+        <div class="change-desc">उत्तरपत्रिकांचे स्कॅन करून डिजिटल मूल्यांकन. परीक्षकांना 'ऑनस्क्रीन' मानधन.</div>
+      </div>
+      <div class="change-card navy-card">
+        <div class="change-icon">⚡</div>
+        <div class="change-title">जलद निकाल</div>
+        <div class="change-desc">परीक्षेनंतर १५ एप्रिलपर्यंत निकाल घोषित. गुणपत्रिका व प्रमाणपत्र वितरण ८-१० दिवसांत.</div>
+      </div>
+      <div class="change-card">
+        <div class="change-icon">🏫</div>
+        <div class="change-title">केंद्रे कमी होणार</div>
+        <div class="change-desc">८,५०० वरून ६,००० परीक्षा केंद्रे. असुविधाग्रस्त २,५०० केंद्रे बंद होणार.</div>
+      </div>
+      <div class="change-card green-card">
+        <div class="change-icon">📲</div>
+        <div class="change-title">शिक्षण संक्रमण अॅप</div>
+        <div class="change-desc">इयत्ता ५ वी, ८ वी, १० वी, १२ वी साठी नवीन मोबाईल अॅप सुरू करण्याचे नियोजन.</div>
+      </div>
+      <div class="change-card navy-card">
+        <div class="change-icon">🆓</div>
+        <div class="change-title">फी माफी</div>
+        <div class="change-desc">शाळांनी जून पर्यंत फी माफीची कार्यवाही पूर्ण करावी असे निर्देश.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MUDDHE / KEY QUESTIONS -->
+<section class="section" style="background: var(--gray-100); padding-top: 0; padding-bottom: 64px;">
+  <div class="section-inner">
+    <div class="section-label">विचारार्ह मुद्दे</div>
+    <div class="section-title">तुम्ही <em>कोणत्या मुद्द्यांवर</em> प्रतिक्रिया देऊ शकता?</div>
+
+    <div class="muddhe-grid">
+      <div class="muddha-card">
+        <div class="muddha-header">📄 प्रश्नपत्रिका वितरण</div>
+        <div class="muddha-body">
+          <p>ऑनलाईन प्रश्नपत्रिका योग्य आहे का?</p>
+          <p>केंद्रावर प्रिंट करणे सुरक्षित आहे का?</p>
+          <p>गोपनीयता कशी राखली जावी?</p>
+        </div>
+      </div>
+      <div class="muddha-card">
+        <div class="muddha-header">🖥️ ऑन-स्क्रीन तपासणी</div>
+        <div class="muddha-body">
+          <p>मानवी परीक्षकांनीच गुणांकन करावे का?</p>
+          <p>भाषा व कला विषयांचे मूल्यांकन कसे व्हावे?</p>
+          <p>Re-Evaluation पारदर्शक कशी होईल?</p>
+        </div>
+      </div>
+      <div class="muddha-card">
+        <div class="muddha-header">⏱️ निकाल प्रक्रिया</div>
+        <div class="muddha-body">
+          <p>निकाल जलद असावा की अधिक अचूक?</p>
+          <p>गुणवत्तेवर परिणाम न होता गती वाढवता येईल का?</p>
+        </div>
+      </div>
+      <div class="muddha-card">
+        <div class="muddha-header">🏫 परीक्षा केंद्रे</div>
+        <div class="muddha-body">
+          <p>२,५०० केंद्रे बंद झाल्यास ग्रामीण विद्यार्थ्यांवर परिणाम काय?</p>
+          <p>दूरच्या केंद्रांवर जाणे शक्य आहे का?</p>
+        </div>
+      </div>
+      <div class="muddha-card">
+        <div class="muddha-header">💰 परीक्षा शुल्क</div>
+        <div class="muddha-body">
+          <p>डिजिटल प्रक्रियेमुळे खर्च कमी झाल्यास शुल्क कमी करावे का?</p>
+        </div>
+      </div>
+      <div class="muddha-card">
+        <div class="muddha-header">💡 इतर सूचना</div>
+        <div class="muddha-body">
+          <p>विद्यार्थीहितासाठी आणखी कोणते बदल आवश्यक वाटतात?</p>
+          <p>ग्रामीण व शहरी समतोल कसा साधावा?</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM SECTION -->
+<section class="section form-section" id="form-section">
+  <div class="section-inner">
+    <div class="section-label">सहभागी व्हा</div>
+    <div class="section-title">तुमची <em>प्रतिक्रिया नोंदवा</em></div>
+
+    <div class="form-card">
+      <div id="formArea">
+        <div class="form-row">
+          <div class="form-group">
+            <label>पूर्ण नाव *</label>
+            <input type="text" id="name" placeholder="उदा. रमेश पाटील" required>
+          </div>
+          <div class="form-group">
+            <label>इयत्ता / शाखा</label>
+            <select id="class">
+              <option value="">निवडा</option>
+              <option>इयत्ता ९ वी</option>
+              <option>इयत्ता १० वी</option>
+              <option>इयत्ता ११ वी</option>
+              <option>इयत्ता १२ वी</option>
+              <option>पालक</option>
+              <option>शिक्षक</option>
+              <option>इतर</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>शाळा / महाविद्यालय</label>
+            <input type="text" id="school" placeholder="शाळेचे / महाविद्यालयाचे नाव">
+          </div>
+          <div class="form-group">
+            <label>जिल्हा *</label>
+            <select id="district">
+              <option value="">जिल्हा निवडा</option>
+              <option>नाशिक</option><option>पुणे</option><option>मुंबई</option>
+              <option>औरंगाबाद</option><option>नागपूर</option><option>अमरावती</option>
+              <option>सोलापूर</option><option>कोल्हापूर</option><option>सातारा</option>
+              <option>सांगली</option><option>जळगाव</option><option>अहमदनगर</option>
+              <option>धुळे</option><option>नंदुरबार</option><option>इतर</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 18px;">
+          <label>प्रतिक्रिया प्रकार *</label>
+          <div class="reaction-type-row">
+            <button class="reaction-btn support" onclick="selectReaction('समर्थन', this)">✅ समर्थन</button>
+            <button class="reaction-btn oppose" onclick="selectReaction('विरोध', this)">❌ विरोध</button>
+            <button class="reaction-btn suggest" onclick="selectReaction('सूचना', this)">💡 सूचना</button>
+            <button class="reaction-btn question" onclick="selectReaction('प्रश्न', this)">❓ प्रश्न</button>
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 22px;">
+          <label>तुमची प्रतिक्रिया *</label>
+          <textarea id="reaction" placeholder="येथे तुमचे मत, सूचना किंवा प्रश्न लिहा... (किमान ५० शब्द)"></textarea>
+        </div>
+
+        <button class="submit-btn" onclick="submitForm()" id="submitBtn">
+          🗳️ प्रतिक्रिया सादर करा
+        </button>
+
+        <p class="form-note">
+          ⚠️ सर्व प्रतिक्रिया सभ्य, तथ्याधारित असाव्यात. कोणत्याही व्यक्ती / संस्थेबद्दल अपमानास्पद मजकूर स्वीकारला जाणार नाही.
+        </p>
+      </div>
+
+      <div class="success-msg" id="successMsg">
+        🎉 धन्यवाद! तुमची प्रतिक्रिया यशस्वीरित्या नोंदवली गेली.<br>
+        <small>JKMVS तुमच्या मताची दखल घेईल आणि शासनाकडे सादर करेल.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHART SECTION -->
+<section class="section chart-section" id="chart-section">
+  <div class="section-inner">
+    <div class="section-label">Live Results</div>
+    <div class="section-title">प्रतिक्रियांचा <em style="color:var(--gold-light)">आढावा</em></div>
+
+    <div class="chart-wrapper">
+      <div id="chartContent" class="loading-state">
+        ⏳ प्रतिक्रिया लोड होत आहेत...
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="slogan">"विद्यार्थ्यांचा आवाज ऐका — विद्यार्थ्यांचे भविष्य घडवा."</div>
+    <p style="font-size:14px; color:rgba(255,255,255,0.7); margin-bottom:8px;">
+      जीवन केशरी मराठी विद्यार्थी समूह, नाशिक<br>
+      समूहप्रमुख: <strong style="color:#fff;">प्रसाद अरविंद भालेकर</strong>
+    </p>
+    <div class="contact-row">
+      📧 <a href="mailto:jivankeshrimarathi@gmail.com">jivankeshrimarathi@gmail.com</a>
+    </div>
+    <div class="hashtag">#विद्यार्थीहितसुरक्षा_मोहिम_२०२६</div>
+    <div style="margin-top:24px; font-size:11px; color:rgba(255,255,255,0.3);">
+      © २०२६ JKMVS Nashik. GitHub Pages वर प्रकाशित.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── State ──
+  let selectedReaction = '';
+  let counts = { 'समर्थन': 0, 'विरोध': 0, 'सूचना': 0, 'प्रश्न': 0 };
+
+  // Load from localStorage
+  (function init() {
+    const saved = localStorage.getItem('jkmvs_counts');
+    if (saved) {
+      try { counts = JSON.parse(saved); } catch(e) {}
+    }
+    renderChart();
+    // Animate bars after slight delay
+    setTimeout(animateBars, 400);
+  })();
+
+  function selectReaction(type, btn) {
+    selectedReaction = type;
+    document.querySelectorAll('.reaction-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  function submitForm() {
+    const name = document.getElementById('name').value.trim();
+    const district = document.getElementById('district').value;
+    const reaction = document.getElementById('reaction').value.trim();
+
+    if (!name) { alert('कृपया तुमचे नाव भरा.'); return; }
+    if (!district) { alert('कृपया जिल्हा निवडा.'); return; }
+    if (!selectedReaction) { alert('कृपया प्रतिक्रिया प्रकार निवडा.'); return; }
+    if (reaction.length < 20) { alert('कृपया किमान २० अक्षरांची प्रतिक्रिया द्या.'); return; }
+
+    const btn = document.getElementById('submitBtn');
+    btn.disabled = true;
+    btn.textContent = '⏳ सादर होत आहे...';
+
+    // Build email body
+    const classVal = document.getElementById('class').value || 'नमूद नाही';
+    const school = document.getElementById('school').value || 'नमूद नाही';
+    const timestamp = new Date().toLocaleString('mr-IN');
+
+    const subject = encodeURIComponent(`विद्यार्थी हितसुरक्षा मोहिम २०२६ — प्रतिक्रिया: ${selectedReaction}`);
+    const body = encodeURIComponent(
+`विद्यार्थी हितसुरक्षा मोहिम २०२६ — नवीन प्रतिक्रिया
+=============================================
+नाव: ${name}
+इयत्ता / शाखा: ${classVal}
+शाळा / महाविद्यालय: ${school}
+जिल्हा: ${district}
+प्रतिक्रिया प्रकार: ${selectedReaction}
+वेळ: ${timestamp}
+---------------------------------------------
+प्रतिक्रिया:
+${reaction}
+=============================================
+JKMVS Nashik | #विद्यार्थीहितसुरक्षा_मोहिम_२०२६`
+    );
+
+    // Open mailto (works without backend)
+    window.location.href = `mailto:jivankeshrimarathi@gmail.com?subject=${subject}&body=${body}`;
+
+    // Update counts
+    counts[selectedReaction] = (counts[selectedReaction] || 0) + 1;
+    localStorage.setItem('jkmvs_counts', JSON.stringify(counts));
+
+    // Show success
+    setTimeout(() => {
+      document.getElementById('formArea').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+      renderChart();
+      animateBars();
+      document.getElementById('chart-section').scrollIntoView({ behavior: 'smooth' });
+    }, 600);
+  }
+
+  function renderChart() {
+    const total = Object.values(counts).reduce((a, b) => a + b, 0);
+    const rows = [
+      { key: 'समर्थन', label: '✅ समर्थन', cls: 'bar-support' },
+      { key: 'विरोध', label: '❌ विरोध', cls: 'bar-oppose' },
+      { key: 'सूचना', label: '💡 सूचना', cls: 'bar-suggest' },
+      { key: 'प्रश्न', label: '❓ प्रश्न', cls: 'bar-question' },
+    ];
+
+    const maxVal = Math.max(...Object.values(counts), 1);
+
+    let html = '<div class="chart-bars">';
+    rows.forEach(r => {
+      const val = counts[r.key] || 0;
+      const pct = total === 0 ? 0 : Math.round((val / maxVal) * 100);
+      html += `
+        <div class="chart-row">
+          <div class="chart-label">${r.label}</div>
+          <div class="bar-track">
+            <div class="bar-fill ${r.cls}" data-target="${pct}" style="width:0%">
+              ${val > 0 ? Math.round((val/total)*100)+'%' : ''}
+            </div>
+          </div>
+          <div class="bar-count">${val}</div>
+        </div>`;
+    });
+    html += '</div>';
+    html += `<div class="chart-total"><strong>${total}</strong>एकूण प्रतिक्रिया नोंदवल्या</div>`;
+
+    document.getElementById('chartContent').innerHTML = html;
+    document.getElementById('chartContent').classList.remove('loading-state');
+  }
+
+  function animateBars() {
+    document.querySelectorAll('.bar-fill').forEach(bar => {
+      const target = bar.dataset.target;
+      setTimeout(() => { bar.style.width = target + '%'; }, 100);
+    });
+  }
+
+  // Animate bars when chart section comes into view
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) animateBars(); });
+  }, { threshold: 0.3 });
+
+  const chartSection = document.getElementById('chart-section');
+  if (chartSection) observer.observe(chartSection);
+</script>
+
+</body>
+</html>
